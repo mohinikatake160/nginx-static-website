@@ -1,3 +1,4 @@
+
 # Static Website on Nginx (Ubuntu)
 
 A simple static website hosted on an Ubuntu server using Nginx.
@@ -52,3 +53,4 @@ nginx/mysite.conf    # Nginx server block
 - Add HTTPS with Certbot
 - Automate deployment with GitHub Actions
 - Containerize with Docker
+
